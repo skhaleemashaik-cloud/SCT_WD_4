@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager - To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <header>
+        <h1>My To-Do List</h1>
+        <p>Add, organize, edit and complete your tasks.</p>
+      </header>
+
+      <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" placeholder="Enter a task..." required>
+        <input id="dateInput" type="date">
+        <input id="timeInput" type="time">
+        <button type="submit">Add Task</button>
+      </form>
+
+      <div class="toolbar">
+        <select id="filter">
+          <option value="all">All Tasks</option>
+          <option value="pending">Pending</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button id="clearCompleted" class="secondary">Clear Completed</button>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <p id="emptyMessage" class="empty">No tasks yet. Add your first task!</p>
+
+      <footer>
+        <span id="taskCount">0 tasks</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

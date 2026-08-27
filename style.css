@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 30px 15px;
+}
+
+.app {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 32px;
+  color: #222;
+}
+
+header p {
+  margin-top: 8px;
+  color: #666;
+}
+
+.task-form {
+  display: grid;
+  grid-template-columns: 1fr 150px 120px auto;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 15px;
+}
+
+button {
+  border: none;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.secondary {
+  background: #555;
+}
+
+#taskList {
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.task-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1;
+}
+
+.task-check {
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+.task-info h3 {
+  color: #222;
+  font-size: 17px;
+  margin-bottom: 6px;
+  word-break: break-word;
+}
+
+.task-info p {
+  color: #777;
+  font-size: 13px;
+}
+
+.completed h3 {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.actions {
+  display: flex;
+  gap: 7px;
+}
+
+.actions button {
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.edit {
+  background: #f0ad4e;
+}
+
+.delete {
+  background: #d9534f;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  padding: 25px;
+}
+
+footer {
+  margin-top: 15px;
+  text-align: right;
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+
+  .task {
+    align-items: flex-start;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 450px) {
+  .card {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+  }
+}
